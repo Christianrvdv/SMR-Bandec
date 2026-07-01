@@ -9,7 +9,7 @@ version = "0.0.1-SNAPSHOT"
 
 java {
 	toolchain {
-		languageVersion = JavaLanguageVersion.of(24)
+		languageVersion = JavaLanguageVersion.of(17)
 	}
 }
 
@@ -35,8 +35,7 @@ dependencies {
 	runtimeOnly("org.postgresql:postgresql")  // nueva
 
 	// Captura de paquetes de red
-	implementation("org.pcap4j:pcap4j-core:1.8.2")
-	implementation("org.pcap4j:pcap4j-packetfactory-static:1.8.2")
+	implementation("org.pcap4j:pcap4j-core:1.8.1")
 
 	// Lombok
 	compileOnly("org.projectlombok:lombok")               // nueva
